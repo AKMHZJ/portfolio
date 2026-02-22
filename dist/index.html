@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mohamed Ghdaigui — Portfolio</title>
+    
+    <!-- Script to prevent theme flash -->
+    <script>
+      if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    </script>
+    <meta name="description" content="Mohamed Ghdaigui — Senior Software Engineer and Product Designer specializing in building exceptional digital experiences." />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mohamed Ghdaigui — Portfolio" />
+    <meta property="og:description" content="Mohamed Ghdaigui — Senior Software Engineer and Product Designer specializing in building exceptional digital experiences." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="Your Name — Portfolio" />
+    <meta property="twitter:description" content="Senior Software Engineer and Product Designer specializing in building exceptional digital experiences." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="/assets/index-Dc2ODm7f.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BkPLAD01.css">
+  </head>
+  <body class="antialiased transition-colors duration-300">
+    <div id="root"></div>
+  </body>
+</html>
